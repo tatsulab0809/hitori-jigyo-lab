@@ -1,5 +1,13 @@
 export const articles = [
   {
+    title: "AIの「やりました」は何で確認する？ 業務キットDoneProofを作った記録",
+    description: "AIに任せた仕事の完了をどう確かめるか。報告と証拠を分けて記録するDoneProofの制作過程、使い方、限界を紹介します。",
+    href: "/articles/ai-work-completion-proof-doneproof/",
+    category: "副業実験ログ",
+    date: "2026-12-08",
+    image: "/images/doneproof-cover.png"
+  },
+  {
     title: "JLDのSubstackを海外向けメディアの中心にすることにした",
     description: "Japan Local DeskのSubstackを整え、独自サイトやMediumと役割を分けながら、海外向けメディア事業として育てる方針を記録します。",
     href: "/articles/jld-substack-media-setup/",
